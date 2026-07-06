@@ -1,0 +1,4 @@
+category,difficulty,question,expected_answer
+Python,easy,What is a list?,A list is a mutable ordered collection in Python.
+Python,medium,Explain list comprehension,List comprehension is a concise way to create lists using a single line.
+SQL,easy,What is a primary key?,Primary key uniquely identifies a table row.

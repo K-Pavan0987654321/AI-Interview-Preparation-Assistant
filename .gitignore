@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLLs
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Distribution / packaging
+.Python
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# logs
+*.log
+
+# SQLite db
+database/*.db
+database/*.sqlite3
+app.db
+
+# dotenv
+.env
+
+# static build
+static/dist/

@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block body %}
+<div class="container py-4">
+  <h2>Users</h2>
+  <table class="table">
+    <thead><tr><th>ID</th><th>Username</th><th>Email</th><th>Admin</th><th></th></tr></thead>
+    <tbody>
+      {% for u in users %}
+        <tr>
+          <td>{{ u.id }}</td>
+          <td>{{ u.username }}</td>
+          <td>{{ u.email }}</td>
+          <td>{{ 'Yes' if u.is_admin else 'No' }}</td>
+          <td><a href="{{ url_for('admin.user_attempts', user_id=u.id) }}" class="btn btn-sm btn-outline-primary">Attempts</a></td>
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block body %}
+<div class="container py-4">
+  <h2>Manage Questions</h2>
+  <a href="{{ url_for('admin.add_question') }}" class="btn btn-primary mb-3">Add Question</a>
+  <div class="list-group">
+    {% for q in questions %}
+      <div class="list-group-item">
+        <div class="d-flex justify-content-between">
+          <div>
+            <strong>{{ q.question }}</strong>
+            <div class="small text-muted">{{ q.category }} • {{ q.difficulty }}</div>
+          </div>
+          <div>
+            <a class="btn btn-sm btn-outline-secondary" href="{{ url_for('admin.edit_question', q_id=q.id) }}">Edit</a>
+          </div>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

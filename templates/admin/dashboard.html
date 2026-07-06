@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% block body %}
+<div class="container-fluid p-4">
+  <h1 class="mb-4">Admin Dashboard</h1>
+  <div class="row">
+    <div class="col-md-3">
+      <div class="card mb-3">
+        <div class="card-body">
+          <small class="text-muted">Users</small>
+          <div class="h3">{{ user_count }}</div>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card mb-3">
+        <div class="card-body">
+          <small class="text-muted">Questions</small>
+          <div class="h3">{{ question_count }}</div>
+        }
+      </div>
+    </div>
+    <div class":"col-md-3">
+      <div class="card mb-3">
+        <div class="card-body">
+          <small class="text-muted">Attempts</small>
+          <div class="h3">{{ attempt_count }}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

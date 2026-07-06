@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block body %}
+<div class="container py-4">
+  <h2>{{ action }} Question</h2>
+  <form method="post">
+    {{ form.hidden_tag() }}
+    <div class="mb-3">
+      {{ form.category.label }}
+      {{ form.category(class_='form-control') }}
+    </div>
+    <div class="mb-3">
+      {{ form.difficulty.label }}
+      {{ form.difficulty(class_='form-select') }}
+    </div>
+    <div class="mb-3">
+      {{ form.question.label }}
+      {{ form.question(class_='form-control', rows=6) }}
+    </div>
+    <div class="mb-3">
+      {{ form.expected_answer.label }}
+      {{ form.expected_answer(class_='form-control', rows=6) }}
+    </div>
+    <button class="btn btn-primary">{{ action }}</button>
+    <a href="{{ url_for('admin.questions') }}" class="btn btn-secondary">Cancel</a>
+  </form>
+</div>
+{% endblock %}
